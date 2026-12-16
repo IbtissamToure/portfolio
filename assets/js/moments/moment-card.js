@@ -1,57 +1,40 @@
-// MomentCard: one slide (whole photo, title, description, optional metadata).
+// MomentCard: the photo and the caption, shared by the dial, the static row and the lightbox.
+
+export const pad = (n) => String(n).padStart(2, '0');
 
 export function momentMeta(moment) {
-  return [moment.event, moment.location, moment.date]
-    .map((value) => (value || '').trim())
-    .filter(Boolean)
-    .join(' · ');
+  return [moment.event, moment.location, moment.date].filter(Boolean).join(' · ');
 }
 
-function el(tag, className, text) {
+export function el(tag, className, text) {
   const node = document.createElement(tag);
   node.className = className;
   if (text) node.textContent = text;
   return node;
 }
 
-export function createMomentCard(moment, { index, total, clone = false }) {
-  const card = el('div', 'moments__card');
-  card.dataset.index = index;
-  // The card takes the photo's own shape, so nothing is ever cropped.
-  card.style.setProperty('--photo-w', moment.width);
-  card.style.setProperty('--photo-h', moment.height);
-
-  // Loop clones are visual only: hidden from assistive tech, nothing focusable.
-  const photo = el(clone ? 'div' : 'button', 'moments__photo');
-  if (clone) {
-    card.setAttribute('aria-hidden', 'true');
-  } else {
-    card.setAttribute('role', 'group');
-    card.setAttribute('aria-roledescription', 'slide');
-    card.setAttribute('aria-label', `${index + 1} of ${total}`);
-    photo.type = 'button';
-    photo.setAttribute('aria-haspopup', 'dialog');
-  }
-
+// The whole photo, never cropped: the button takes the photo's own shape.
+export function createPhoto(moment) {
+  const button = el('button', 'moment-photo');
+  button.type = 'button';
   const img = document.createElement('img');
-  img.loading = index === 0 && !clone ? 'eager' : 'lazy';
+  img.loading = 'lazy';
   img.decoding = 'async';
   img.draggable = false;
   img.width = moment.width;
   img.height = moment.height;
   img.alt = moment.alt;
   img.src = moment.image;
-  photo.append(img);
+  button.append(img);
+  return button;
+}
 
-  const frame = el('div', 'moments__frame');
-  frame.append(photo);
-  card.append(
-    frame,
-    el('h3', 'moments__title', moment.title),
-    el('p', 'moments__desc', moment.description)
-  );
-
+export function createCaption(moment, index, total) {
+  const caption = el('div', 'moment-caption');
+  const count = el('p', 'moment-index', `${pad(index + 1)} / ${pad(total)}`);
+  count.dir = 'ltr';
+  caption.append(count, el('h3', 'moment-title', moment.title), el('p', 'moment-desc', moment.description));
   const meta = momentMeta(moment);
-  if (meta) card.append(el('p', 'moments__meta', meta));
-  return card;
+  if (meta) caption.append(el('p', 'moment-meta', meta));
+  return caption;
 }

@@ -1,11 +1,9 @@
 // Lightbox: reusable, knows nothing about the carousel.
-// createLightbox().open({ src, alt, title, meta }, { returnFocus, onClose });
+// createLightbox().open({ src, alt, title, meta }, { closeLabel, returnFocus, onClose });
 
 export function createLightbox() {
   const dialog = document.createElement('dialog');
   dialog.className = 'lightbox';
-  dialog.lang = 'en';
-  dialog.dir = 'ltr';
   dialog.setAttribute('aria-labelledby', 'lightbox-title');
   dialog.innerHTML = `
     <button type="button" class="lightbox__close" aria-label="Close">
@@ -35,6 +33,7 @@ export function createLightbox() {
     img.src = item.src;
     title.textContent = item.title || '';
     meta.textContent = item.meta || '';
+    closeBtn.setAttribute('aria-label', options.closeLabel || 'Close');
 
     const { body, documentElement } = document;
     const scrollbar = window.innerWidth - documentElement.clientWidth;

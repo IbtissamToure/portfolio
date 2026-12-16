@@ -1,5 +1,5 @@
 {
-  "_instructions": "One object per photo, in display order. image, alt, title and description are required; event, location, date and focalPoint are optional (empty string = hide). Images live in assets/moments/. Faces in these photos are already covered with the IT monogram on purpose: do not crop the monogram off or replace the images.",
+  "_instructions": "One object per photo, in display order. image, alt, title and description are required; event, location, date and focalPoint are optional (empty string = hide). Images live in assets/moments/. Faces in these photos are already covered with the IT monogram on purpose: do not crop the monogram off or replace the images. Optional: width and height (the photo's pixel size; measured automatically if left out) and ar (Arabic alt, title, description, event, location, date; any field left out falls back to English).",
   "section": {
     "title": "Beyond the Screen",
     "subtitle": "Selected moments"
@@ -16,7 +16,15 @@
       "event": "Inbound Summer Research Program · JRCAI (KFUPM & SDAIA)",
       "location": "KFUPM",
       "date": "Aug 2026",
-      "focalPoint": "45% 50%"
+      "focalPoint": "45% 50%",
+      "ar": {
+        "alt": "ابتسام أثناء تسلّم شهادة تدريب من منسق مركز الأبحاث، وإلى جانبهما أحد الزملاء",
+        "title": "تكريم في مركز الأبحاث المشترك للذكاء الاصطناعي",
+        "description": "قدّمتُ بحثي أمام أعضاء هيئة التدريس والطلاب في المركز، ثم كرّمني منسق المركز.",
+        "event": "برنامج البحث الصيفي (Inbound) · مركز الأبحاث المشترك للذكاء الاصطناعي بين سدايا وجامعة الملك فهد",
+        "location": "جامعة الملك فهد للبترول والمعادن",
+        "date": "أغسطس 2026"
+      }
     },
     {
       "id": "vgmkg-poster",
@@ -29,7 +37,15 @@
       "event": "KFUPM Inbound Summer Research Program 2026",
       "location": "KFUPM",
       "date": "Aug 2026",
-      "focalPoint": "50% 30%"
+      "focalPoint": "50% 30%",
+      "ar": {
+        "alt": "ابتسام بجانب الملصق البحثي لمشروع VGMKG في معرض ملصقات البرنامج",
+        "title": "عرض بحث VGMKG",
+        "description": "قدّمتُ ملصقي البحثي عن التعرف على سمات المشاة في الصور الجوية بالاسترشاد بمدى ظهور أجزاء الجسم.",
+        "event": "برنامج البحث الصيفي 2026 (Inbound)",
+        "location": "جامعة الملك فهد للبترول والمعادن",
+        "date": "أغسطس 2026"
+      }
     },
     {
       "id": "inbound-certificate",
@@ -42,7 +58,15 @@
       "event": "KFUPM Inbound Summer Research Program 2026",
       "location": "KFUPM",
       "date": "Aug 2026",
-      "focalPoint": "50% 30%"
+      "focalPoint": "50% 30%",
+      "ar": {
+        "alt": "ابتسام مع شهادة إتمام برنامج البحث الصيفي من جامعة الملك فهد للبترول والمعادن",
+        "title": "إتمام برنامج البحث الصيفي",
+        "description": "تسلّمتُ شهادة إتمام البرنامج في ختامه، بعد صيف من البحث العلمي في جامعة الملك فهد للبترول والمعادن.",
+        "event": "برنامج البحث الصيفي 2026 (Inbound)",
+        "location": "جامعة الملك فهد للبترول والمعادن",
+        "date": "أغسطس 2026"
+      }
     },
     {
       "id": "leap-aou",
@@ -55,7 +79,15 @@
       "event": "LEAP 2026",
       "location": "Riyadh",
       "date": "Sep 2026",
-      "focalPoint": "50% 40%"
+      "focalPoint": "50% 40%",
+      "ar": {
+        "alt": "ابتسام في جناح الجامعة العربية المفتوحة، خلف منصة عليها جهاز لوحي يعرض رموز QR",
+        "title": "تمثيل جامعتي في مؤتمر ليب",
+        "description": "مثّلتُ الجامعة العربية المفتوحة في جناحها، واستقبلتُ الزوار في مؤتمر ليب 2026.",
+        "event": "ليب 2026 (LEAP)",
+        "location": "الرياض",
+        "date": "سبتمبر 2026"
+      }
     },
     {
       "id": "bousla-workshop",
@@ -68,7 +100,15 @@
       "event": "Bousla Fatah Program · WAMY",
       "location": "",
       "date": "Sep 2026",
-      "focalPoint": "50% 60%"
+      "focalPoint": "50% 60%",
+      "ar": {
+        "alt": "طاولة ورشة عليها خرز وخيوط تطريز وحبال مكرمية وخيوط صوف، أمام لوحة برنامج بوصلة فتاة التابع للندوة العالمية للشباب الإسلامي",
+        "title": "تقديم ورشة صناعة الميداليات اليدوية",
+        "description": "صمّمتُ وقدّمتُ ورشة تطبيقية في صناعة ميداليات المفاتيح اليدوية لطالبات الندوة العالمية للشباب الإسلامي.",
+        "event": "برنامج بوصلة فتاة · الندوة العالمية للشباب الإسلامي",
+        "location": "",
+        "date": "سبتمبر 2026"
+      }
     },
     {
       "id": "accounting-day",
@@ -81,7 +121,15 @@
       "event": "Business Club · Arab Open University",
       "location": "",
       "date": "Oct 2026",
-      "focalPoint": "50% 75%"
+      "focalPoint": "50% 75%",
+      "ar": {
+        "alt": "صورة مقرّبة لبطاقة مشارك من نادي الأعمال بالجامعة العربية المفتوحة تحمل اسم ابتسام",
+        "title": "تنظيم مسابقة اليوم العالمي للمحاسبة",
+        "description": "شاركتُ في اليوم العالمي للمحاسبة بالجامعة العربية المفتوحة، ونظّمتُ مسابقته ضمن نيابة رئاسة لجنة إدارة المسابقات.",
+        "event": "نادي الأعمال · الجامعة العربية المفتوحة",
+        "location": "",
+        "date": "أكتوبر 2026"
+      }
     },
     {
       "id": "sima-portfolio-session",
@@ -94,7 +142,15 @@
       "event": "Sima · Empowerment Compass Program · WAMY",
       "location": "",
       "date": "Nov 2026",
-      "focalPoint": "50% 88%"
+      "focalPoint": "50% 88%",
+      "ar": {
+        "alt": "ملصق برنامج سِمَة من بوصلة التمكين التابع للندوة العالمية للشباب الإسلامي، ويعرض لقاءاته الثلاثة، ومنها لقاء ابتسام عن بناء ملف أعمال احترافي",
+        "title": "كيف تبني ملف أعمال احترافيًا؟",
+        "description": "قدّمتُ اللقاء الثالث من البرنامج، ورافقتُ فيه الخريجين وطلاب الدراسات العليا في بناء ملف أعمال يعرض مشاريعهم وإنجازاتهم.",
+        "event": "سِمَة · بوصلة التمكين · الندوة العالمية للشباب الإسلامي",
+        "location": "",
+        "date": "نوفمبر 2026"
+      }
     },
     {
       "id": "rawafid-research",
@@ -107,7 +163,15 @@
       "event": "Rawafid · WAMY Graduates' Ceremony",
       "location": "",
       "date": "Nov 2026",
-      "focalPoint": "60% 45%"
+      "focalPoint": "60% 45%",
+      "ar": {
+        "alt": "ابتسام بوشاح الندوة العالمية للشباب الإسلامي أثناء شرح معروضها البحثي لمجموعة من الضيوف",
+        "title": "عرض بحثي في حفل روافد",
+        "description": "شرحتُ للضيوف بحثي VGMKG في روافد، حفل خريجي الندوة العالمية للشباب الإسلامي لعام 2026.",
+        "event": "روافد · حفل خريجي الندوة العالمية للشباب الإسلامي",
+        "location": "",
+        "date": "نوفمبر 2026"
+      }
     },
     {
       "id": "saif-aegis-demo",
@@ -120,7 +184,15 @@
       "event": "SAIF",
       "location": "",
       "date": "Nov 2026",
-      "focalPoint": "50% 20%"
+      "focalPoint": "50% 20%",
+      "ar": {
+        "alt": "ابتسام أثناء شرح مشروع درع (Aegis) لأحد الضيوف في جناحها بالمعرض",
+        "title": "تقديم مشروع درع (Aegis) في معرض سيف",
+        "description": "عرضتُ على الضيوف والزوار مشروع درع، نظامنا لتقليل البيانات وفق الغرض عند استخدام الذكاء الاصطناعي التوليدي في المؤسسات.",
+        "event": "معرض سيف (SAIF)",
+        "location": "",
+        "date": "نوفمبر 2026"
+      }
     },
     {
       "id": "saif-aegis-poster",
@@ -133,7 +205,15 @@
       "event": "SAIF",
       "location": "",
       "date": "Nov 2026",
-      "focalPoint": "40% 50%"
+      "focalPoint": "40% 50%",
+      "ar": {
+        "alt": "ابتسام مع الإشارة إلى قسم المقدمة في الملصق البحثي لمشروع درع (Aegis)",
+        "title": "شرح البحث وراء مشروع درع (Aegis)",
+        "description": "شرحتُ للزوار ملصقنا البحثي، من مشكلة تسرّب البيانات إلى أدوات الذكاء الاصطناعي التوليدي وصولًا إلى نتائجنا.",
+        "event": "معرض سيف (SAIF)",
+        "location": "",
+        "date": "نوفمبر 2026"
+      }
     },
     {
       "id": "saif-medal",
@@ -146,7 +226,15 @@
       "event": "SAIF",
       "location": "",
       "date": "Nov 2026",
-      "focalPoint": "55% 50%"
+      "focalPoint": "55% 50%",
+      "ar": {
+        "alt": "ميدالية معرض سيف (SAIF) داخل علبة عرض مفتوحة",
+        "title": "ميدالية لمشروع درع (Aegis)",
+        "description": "نال عمل فريقنا على مشروع درع ميدالية في معرض سيف.",
+        "event": "معرض سيف (SAIF)",
+        "location": "",
+        "date": "نوفمبر 2026"
+      }
     }
   ]
 }

@@ -345,7 +345,7 @@ window.PORTFOLIO_AR = {
   'write.read': 'اقرأ على Medium',
   'write.all': 'الملف الشخصي على Medium',
 
-  /* Moments: the cards themselves are in assets/data/gallery-moments.json, in English */
+  /* Moments: each caption's Arabic is in its "ar" block in assets/data/gallery-moments.json */
   'moments.title': 'ما وراء الشاشة',
   'moments.intro': 'لحظات مختارة',
 
