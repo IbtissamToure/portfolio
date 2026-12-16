@@ -21,6 +21,7 @@ window.PORTFOLIO_AR = {
   'nav.skills': 'المهارات',
   'nav.education': 'التعليم',
   'nav.writing': 'الكتابة',
+  'nav.moments': 'لحظات',
   'nav.contact': 'التواصل',
 
   /* Status */
@@ -343,6 +344,10 @@ window.PORTFOLIO_AR = {
   'write.excerpt': 'مع تنامي قوة الذكاء الاصطناعي، هل يمكن أن يبدأ البشر في التعامل مع التقنية بوصفها مصدرًا للسلطة أو المعنى، بل وللتبجيل؟ يستكشف هذا المقال الجذور الفلسفية لعلاقتنا بالأنظمة الذكية، وما قد نتخلى عنه في هذا المسار.',
   'write.read': 'اقرأ على Medium',
   'write.all': 'الملف الشخصي على Medium',
+
+  /* Moments: the cards themselves are in assets/data/gallery-moments.json, in English */
+  'moments.title': 'ما وراء الشاشة',
+  'moments.intro': 'لحظات مختارة',
 
   /* Contact and footer */
   'contact.title': 'لنتواصل',

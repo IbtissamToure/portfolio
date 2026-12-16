@@ -1,0 +1,152 @@
+{
+  "_instructions": "One object per photo, in display order. image, alt, title and description are required; event, location, date and focalPoint are optional (empty string = hide). Images live in assets/moments/. Faces in these photos are already covered with the IT monogram on purpose: do not crop the monogram off or replace the images.",
+  "section": {
+    "title": "Beyond the Screen",
+    "subtitle": "Selected moments"
+  },
+  "moments": [
+    {
+      "id": "jrcai-recognition",
+      "image": "assets/moments/01-jrcai-recognition.jpg",
+      "width": 1280,
+      "height": 720,
+      "alt": "Ibtissam receiving a certificate of training from the research center coordinator, with a colleague standing beside them",
+      "title": "Recognized at the Joint Research Center for AI",
+      "description": "Presented my research to the center's faculty and students, then was honored by the center's coordinator.",
+      "event": "Inbound Summer Research Program · JRCAI (KFUPM & SDAIA)",
+      "location": "KFUPM",
+      "date": "Aug 2026",
+      "focalPoint": "45% 50%"
+    },
+    {
+      "id": "vgmkg-poster",
+      "image": "assets/moments/02-vgmkg-poster.jpg",
+      "width": 960,
+      "height": 1280,
+      "alt": "Ibtissam standing beside her VGMKG research poster at the program's poster exhibition",
+      "title": "Presenting VGMKG",
+      "description": "Presented my research poster on visibility-guided pedestrian attribute recognition from aerial views.",
+      "event": "KFUPM Inbound Summer Research Program 2026",
+      "location": "KFUPM",
+      "date": "Aug 2026",
+      "focalPoint": "50% 30%"
+    },
+    {
+      "id": "inbound-certificate",
+      "image": "assets/moments/03-inbound-certificate.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "Ibtissam holding her KFUPM certificate of completion for the Inbound Summer Research Program",
+      "title": "Completing the Inbound Summer Research Program",
+      "description": "Received my certificate of completion at the close of the program, after a summer of research at KFUPM.",
+      "event": "KFUPM Inbound Summer Research Program 2026",
+      "location": "KFUPM",
+      "date": "Aug 2026",
+      "focalPoint": "50% 30%"
+    },
+    {
+      "id": "leap-aou",
+      "image": "assets/moments/04-leap-aou.jpg",
+      "width": 1104,
+      "height": 1280,
+      "alt": "Ibtissam at the Arab Open University booth, behind a counter with a tablet showing QR codes",
+      "title": "Representing My University at LEAP",
+      "description": "Represented Arab Open University at its booth, welcoming visitors at LEAP 2026.",
+      "event": "LEAP 2026",
+      "location": "Riyadh",
+      "date": "Sep 2026",
+      "focalPoint": "50% 40%"
+    },
+    {
+      "id": "bousla-workshop",
+      "image": "assets/moments/05-bousla-workshop.jpg",
+      "width": 960,
+      "height": 1280,
+      "alt": "A workshop table laid out with beads, embroidery threads, macramé cord and yarn in front of a WAMY Bousla Fatah banner",
+      "title": "Leading a Handmade Keychains Workshop",
+      "description": "Designed and ran a hands-on workshop on making handmade keychains for WAMY's female students.",
+      "event": "Bousla Fatah Program · WAMY",
+      "location": "",
+      "date": "Sep 2026",
+      "focalPoint": "50% 60%"
+    },
+    {
+      "id": "accounting-day",
+      "image": "assets/moments/06-accounting-day.jpg",
+      "width": 1280,
+      "height": 1280,
+      "alt": "Close-up of a participant badge from the AOU Business Club bearing Ibtissam's name",
+      "title": "Organizing World Accounting Day's Competition",
+      "description": "Took part in World Accounting Day at AOU and organized its competition as Vice President of the Competitions Committee.",
+      "event": "Business Club · Arab Open University",
+      "location": "",
+      "date": "Oct 2026",
+      "focalPoint": "50% 75%"
+    },
+    {
+      "id": "sima-portfolio-session",
+      "image": "assets/moments/07-sima-portfolio-session.jpg",
+      "width": 1279,
+      "height": 1600,
+      "alt": "Program poster for Sima, an Empowerment Compass program by WAMY, showing its three sessions, including Ibtissam's session on building a professional portfolio",
+      "title": "Teaching How to Build a Professional Portfolio",
+      "description": "Led the program's third session, guiding graduates and postgraduate students through building a portfolio that presents their projects and achievements.",
+      "event": "Sima · Empowerment Compass Program · WAMY",
+      "location": "",
+      "date": "Nov 2026",
+      "focalPoint": "50% 88%"
+    },
+    {
+      "id": "rawafid-research",
+      "image": "assets/moments/08-rawafid-research.jpg",
+      "width": 1076,
+      "height": 705,
+      "alt": "Ibtissam, wearing a WAMY sash, presenting her research display to a group of guests",
+      "title": "Sharing My Research at Rawafid",
+      "description": "Walked guests through my VGMKG research at Rawafid, WAMY's 2026 graduates' ceremony.",
+      "event": "Rawafid · WAMY Graduates' Ceremony",
+      "location": "",
+      "date": "Nov 2026",
+      "focalPoint": "60% 45%"
+    },
+    {
+      "id": "saif-aegis-demo",
+      "image": "assets/moments/09-saif-aegis-demo.jpg",
+      "width": 960,
+      "height": 1280,
+      "alt": "Ibtissam explaining the Aegis project to a guest at her exhibition stand",
+      "title": "Presenting Aegis at SAIF",
+      "description": "Demonstrated Aegis, our purpose-bound data minimization system for enterprise generative-AI use, to guests and visitors.",
+      "event": "SAIF",
+      "location": "",
+      "date": "Nov 2026",
+      "focalPoint": "50% 20%"
+    },
+    {
+      "id": "saif-aegis-poster",
+      "image": "assets/moments/10-saif-aegis-poster.jpg",
+      "width": 1170,
+      "height": 659,
+      "alt": "Ibtissam pointing to the introduction section of the Aegis research poster",
+      "title": "Explaining the Research Behind Aegis",
+      "description": "Walked visitors through our research poster, from the problem of data leaking into generative-AI tools to our results.",
+      "event": "SAIF",
+      "location": "",
+      "date": "Nov 2026",
+      "focalPoint": "40% 50%"
+    },
+    {
+      "id": "saif-medal",
+      "image": "assets/moments/11-saif-medal.jpg",
+      "width": 1280,
+      "height": 720,
+      "alt": "A SAIF medal in an open presentation box",
+      "title": "A Medal for Aegis",
+      "description": "Our team's work on Aegis was awarded a medal at SAIF.",
+      "event": "SAIF",
+      "location": "",
+      "date": "Nov 2026",
+      "focalPoint": "55% 50%"
+    }
+  ]
+}
