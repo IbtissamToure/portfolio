@@ -52,7 +52,7 @@
   <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/bricolage-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/e-mark.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261216b">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217c">
   <link rel="stylesheet" href="assets/css/moments.css?v=20261217b">
 </head>
 <body>
@@ -203,225 +203,255 @@
           <p data-i18n="research.intro">Both studies address aerial computer vision under difficult visual conditions. Both manuscripts have been submitted to journals: VGMKG to Applied Soft Computing and GAMT to Applied Intelligence. Results are reported separately for each dataset.</p>
         </header>
 
+        <!-- To add research: copy one <article class="paper">, give it new ids, and change the text.
+             .paper-row is always visible; .paper-details opens on click or from the URL (#research-vgmkg).
+             Paper, poster, code or demo links go in <p class="project-links"> at the end of .paper-inner, as
+             <a class="text-link" target="_blank" rel="noopener">. Arabic goes in translations.js by data-i18n key. -->
         <!-- Research 1: VGMKG -->
-        <article class="paper spot" aria-labelledby="vgmkg-title" data-reveal>
-          <div class="paper-bar">
-            <span class="paper-code en-run" lang="en">VGMKG</span>
-            <span class="status status-submitted" data-i18n="vgmkg.status">Submitted to Applied Soft Computing</span>
-            <span class="status status-plain" data-i18n="vgmkg.position">First Author</span>
-          </div>
-          <div class="paper-head">
-            <h3 class="paper-title en-run" id="vgmkg-title" lang="en">Visibility-Guided Multimodal Transformer with Knowledge Graph for Aerial Pedestrian Attribute Recognition</h3>
-            <dl class="paper-meta">
-              <div>
-                <dt class="label" data-i18n="paper.authors">Authors</dt>
-                <dd class="en-run" lang="en"><span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span>, Hussein Samma, Abubaker Salih</dd>
-              </div>
-              <div>
-                <dt class="label" data-i18n="paper.affiliation">Affiliation</dt>
-                <dd data-i18n="vgmkg.affil">SDAIA-KFUPM Joint Research Center for AI</dd>
-              </div>
-            </dl>
+        <article class="paper" id="research-vgmkg" aria-labelledby="vgmkg-title" data-reveal>
+          <div class="paper-row">
+            <h3 class="paper-title en-run" id="vgmkg-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="vgmkg-details">Visibility-Guided Multimodal Transformer with Knowledge Graph for Aerial Pedestrian Attribute Recognition</button></h3>
+            <p class="paper-status" data-i18n="vgmkg.status">Submitted to Applied Soft Computing</p>
+            <p class="paper-short" data-i18n="vgmkg.short">Uses the visibility of body parts as an explicit signal, with a heterogeneous knowledge graph, to recognize pedestrian attributes in aerial imagery.</p>
             <ul class="tags paper-focus">
               <li dir="auto" data-i18n="tag.cv">Computer Vision</li>
               <li dir="auto" data-i18n="tag.multimodal">Multimodal Learning</li>
               <li dir="auto" data-i18n="tag.kg">Knowledge Graphs</li>
               <li dir="auto" data-i18n="tag.aerial">Aerial Intelligence</li>
             </ul>
-            <p class="paper-summary" data-i18n="vgmkg.summary">This work treats the visibility of body parts as an explicit signal when recognizing pedestrian attributes in aerial imagery. It combines visual, textual, and structural representations, and uses a heterogeneous knowledge graph to reason over relationships between body parts and attribute groups.</p>
+            <span class="paper-more" aria-hidden="true">
+              <span class="when-closed" data-i18n="paper.more">Read more</span><span class="when-open" data-i18n="paper.less">Close</span>
+              <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+            </span>
           </div>
-
-          <div class="results">
-            <div class="results-main">
-              <div class="results-head">
-                <span class="label" data-i18n="paper.mainResults">Main experimental results</span>
-                <strong data-i18n="vgmkg.dataset">Custom synthetic aerial pedestrian dataset · 5,746 test images</strong>
+          <div class="paper-details" id="vgmkg-details">
+            <div class="paper-inner">
+              <div class="paper-intro">
+                <div>
+                  <h4 class="label" data-i18n="paper.overview">Overview</h4>
+                  <p class="paper-summary" data-i18n="vgmkg.summary">This work treats the visibility of body parts as an explicit signal when recognizing pedestrian attributes in aerial imagery. It combines visual, textual, and structural representations, and uses a heterogeneous knowledge graph to reason over relationships between body parts and attribute groups.</p>
+                </div>
+                <dl class="paper-meta">
+                  <div>
+                    <dt class="label" data-i18n="paper.role">My role</dt>
+                    <dd><span data-i18n="vgmkg.position">First Author</span> · <span class="paper-code en-run" lang="en">VGMKG</span></dd>
+                  </div>
+                  <div>
+                    <dt class="label" data-i18n="paper.authors">Authors</dt>
+                    <dd class="en-run" lang="en"><span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span>, Hussein Samma, Abubaker Salih</dd>
+                  </div>
+                  <div>
+                    <dt class="label" data-i18n="paper.affiliation">Affiliation</dt>
+                    <dd data-i18n="vgmkg.affil">SDAIA-KFUPM Joint Research Center for AI</dd>
+                  </div>
+                </dl>
               </div>
-              <dl class="metrics">
-                <div><dt class="metric-key label" data-i18n="metric.meanAcc">Mean Accuracy</dt><dd class="metric-val" dir="ltr" style="--v:0.8996">89.96%</dd></div>
-                <div><dt class="metric-key label" dir="ltr">mAP</dt><dd class="metric-val" dir="ltr" style="--v:0.8713">87.13%</dd></div>
-                <div><dt class="metric-key label" dir="ltr">Macro-F1</dt><dd class="metric-val" dir="ltr" style="--v:0.8219">82.19%</dd></div>
-                <div><dt class="metric-key label" data-i18n="metric.exact">Exact Match</dt><dd class="metric-val" dir="ltr" style="--v:0.5633">56.33%</dd></div>
-              </dl>
-            </div>
-            <div class="results-side">
-              <div class="results-head">
-                <span class="label" data-i18n="paper.benchmark">Additional benchmark</span>
-                <strong data-i18n="vgmkg.benchName">UAV-Human: a separate evaluation</strong>
+              <div class="results">
+                <div class="results-main">
+                  <div class="results-head">
+                    <span class="label" data-i18n="paper.mainResults">Main experimental results</span>
+                    <strong data-i18n="vgmkg.dataset">Custom synthetic aerial pedestrian dataset · 5,746 test images</strong>
+                  </div>
+                  <dl class="metrics">
+                    <div><dt class="metric-key label" data-i18n="metric.meanAcc">Mean Accuracy</dt><dd class="metric-val" dir="ltr" style="--v:0.8996">89.96%</dd></div>
+                    <div><dt class="metric-key label" dir="ltr">mAP</dt><dd class="metric-val" dir="ltr" style="--v:0.8713">87.13%</dd></div>
+                    <div><dt class="metric-key label" dir="ltr">Macro-F1</dt><dd class="metric-val" dir="ltr" style="--v:0.8219">82.19%</dd></div>
+                    <div><dt class="metric-key label" data-i18n="metric.exact">Exact Match</dt><dd class="metric-val" dir="ltr" style="--v:0.5633">56.33%</dd></div>
+                  </dl>
+                </div>
+                <div class="results-side">
+                  <div class="results-head">
+                    <span class="label" data-i18n="paper.benchmark">Additional benchmark</span>
+                    <strong data-i18n="vgmkg.benchName">UAV-Human: a separate evaluation</strong>
+                  </div>
+                  <dl class="bench-hero">
+                    <div><dt class="metric-key label" data-i18n="metric.meanAcc2">Mean Accuracy</dt><dd class="bench-val" dir="ltr" style="--v:0.6188">61.88%</dd></div>
+                  </dl>
+                  <p class="metric-note" data-i18n="vgmkg.benchNote">Reported on its own. The synthetic-dataset results above were not achieved on UAV-Human.</p>
+                </div>
               </div>
-              <dl class="bench-hero">
-                <div><dt class="metric-key label" data-i18n="metric.meanAcc2">Mean Accuracy</dt><dd class="bench-val" dir="ltr" style="--v:0.6188">61.88%</dd></div>
-              </dl>
-              <p class="metric-note" data-i18n="vgmkg.benchNote">Reported on its own. The synthetic-dataset results above were not achieved on UAV-Human.</p>
-            </div>
-          </div>
 
-          <div class="paper-body">
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.problem">Research problem</h4>
-              <p data-i18n="vgmkg.problem">Recognizing pedestrian attributes in aerial imagery is challenging because of limited visibility, occlusion, small pedestrian appearance, and incomplete visual information. This research explores how explicit visibility information and relationships between body parts can improve attribute recognition.</p>
-            </div>
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.contributions">Key contributions</h4>
-              <ol class="num-list">
-                <li data-i18n="vgmkg.c1"><strong>Visibility-aware reasoning:</strong> body-part visibility is used as an explicit signal during prediction.</li>
-                <li data-i18n="vgmkg.c2"><strong>Multimodal architecture:</strong> visual, textual, and structural representations are integrated.</li>
-                <li data-i18n="vgmkg.c3"><strong>Knowledge graph reasoning:</strong> relationships between body parts and attribute groups are modeled directly.</li>
-                <li data-i18n="vgmkg.c4"><strong>Ablation analysis:</strong> regional and graph pathways improved Mean Accuracy by 2.13 percentage points over the visual-only baseline. Text added another 0.92 points when the graph was present.</li>
-              </ol>
-            </div>
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.method">Methodology</h4>
-              <ul class="method-list">
-                <li><b class="en-run" lang="en">DINOv2 ViT-L/14</b><span data-i18n="vgmkg.m1">Global and regional visual representations</span></li>
-                <li><b class="en-run" lang="en">OWLv2 + SegFormer-B2</b><span data-i18n="vgmkg.m2">Visibility estimation across 17 body parts</span></li>
-                <li><b class="en-run" lang="en">Sentence-BERT</b><span data-i18n="vgmkg.m3">Encoding of visibility descriptions</span></li>
-                <li><b dir="auto" data-i18n="vgmkg.m4k">Knowledge graph</b><span data-i18n="vgmkg.m4">Heterogeneous graph with 26 nodes</span></li>
-                <li><b class="en-run" lang="en">Graph Transformer</b><span data-i18n="vgmkg.m5">Two layers for relational reasoning</span></li>
-                <li><b class="en-run" lang="en">Fusion Transformer</b><span data-i18n="vgmkg.m6">Multimodal fusion for final attribute prediction</span></li>
-              </ul>
-            </div>
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.limits">Limitations</h4>
-              <ul class="plain-list">
-                <li data-i18n="vgmkg.l1">The main dataset is synthetic.</li>
-                <li data-i18n="vgmkg.l2">Additional real-world aerial validation is needed.</li>
-                <li data-i18n="vgmkg.l3">Rare classes and visibility estimation errors remain challenges.</li>
-              </ul>
+              <div class="paper-body">
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.problem">Research problem</h4>
+                  <p data-i18n="vgmkg.problem">Recognizing pedestrian attributes in aerial imagery is challenging because of limited visibility, occlusion, small pedestrian appearance, and incomplete visual information. This research explores how explicit visibility information and relationships between body parts can improve attribute recognition.</p>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.contributions">Key contributions</h4>
+                  <ol class="num-list">
+                    <li data-i18n="vgmkg.c1"><strong>Visibility-aware reasoning:</strong> body-part visibility is used as an explicit signal during prediction.</li>
+                    <li data-i18n="vgmkg.c2"><strong>Multimodal architecture:</strong> visual, textual, and structural representations are integrated.</li>
+                    <li data-i18n="vgmkg.c3"><strong>Knowledge graph reasoning:</strong> relationships between body parts and attribute groups are modeled directly.</li>
+                    <li data-i18n="vgmkg.c4"><strong>Ablation analysis:</strong> regional and graph pathways improved Mean Accuracy by 2.13 percentage points over the visual-only baseline. Text added another 0.92 points when the graph was present.</li>
+                  </ol>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.method">Methodology</h4>
+                  <ul class="method-list">
+                    <li><b class="en-run" lang="en">DINOv2 ViT-L/14</b><span data-i18n="vgmkg.m1">Global and regional visual representations</span></li>
+                    <li><b class="en-run" lang="en">OWLv2 + SegFormer-B2</b><span data-i18n="vgmkg.m2">Visibility estimation across 17 body parts</span></li>
+                    <li><b class="en-run" lang="en">Sentence-BERT</b><span data-i18n="vgmkg.m3">Encoding of visibility descriptions</span></li>
+                    <li><b dir="auto" data-i18n="vgmkg.m4k">Knowledge graph</b><span data-i18n="vgmkg.m4">Heterogeneous graph with 26 nodes</span></li>
+                    <li><b class="en-run" lang="en">Graph Transformer</b><span data-i18n="vgmkg.m5">Two layers for relational reasoning</span></li>
+                    <li><b class="en-run" lang="en">Fusion Transformer</b><span data-i18n="vgmkg.m6">Multimodal fusion for final attribute prediction</span></li>
+                  </ul>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.limits">Limitations</h4>
+                  <ul class="plain-list">
+                    <li data-i18n="vgmkg.l1">The main dataset is synthetic.</li>
+                    <li data-i18n="vgmkg.l2">Additional real-world aerial validation is needed.</li>
+                    <li data-i18n="vgmkg.l3">Rare classes and visibility estimation errors remain challenges.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </article>
 
         <!-- Research 2: GAMT -->
-        <article class="paper spot" aria-labelledby="gamt-title" data-reveal>
-          <div class="paper-bar">
-            <span class="paper-code en-run" lang="en">GAMT</span>
-            <span class="status status-submitted" data-i18n="gamt.status">Submitted to Applied Intelligence</span>
-            <span class="status status-plain" data-i18n="gamt.position">Co-author</span>
-          </div>
-          <div class="paper-head">
-            <h3 class="paper-title en-run" id="gamt-title" lang="en">Geometry-Aware Multimodal Transformer for Human Action Recognition in Crowded Aerial Scenes</h3>
-            <dl class="paper-meta">
-              <div>
-                <dt class="label" data-i18n="paper.authorsOrder">Authors, in manuscript order</dt>
-                <dd class="en-run" lang="en">Abubaker Salih, Hussein Samma, <span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span></dd>
-              </div>
-              <div>
-                <dt class="label" data-i18n="paper.affiliations">Affiliations</dt>
-                <dd data-i18n="gamt.affil">SDAIA-KFUPM Joint Research Center for AI · Arab Open University</dd>
-              </div>
-            </dl>
+        <article class="paper" id="research-gamt" aria-labelledby="gamt-title" data-reveal>
+          <div class="paper-row">
+            <h3 class="paper-title en-run" id="gamt-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="gamt-details">Geometry-Aware Multimodal Transformer for Human Action Recognition in Crowded Aerial Scenes</button></h3>
+            <p class="paper-status" data-i18n="gamt.status">Submitted to Applied Intelligence</p>
+            <p class="paper-short" data-i18n="gamt.short">Combines skeletal geometry with visual features, through geometry-guided attention, to recognize human actions in crowded aerial scenes.</p>
             <ul class="tags paper-focus">
               <li dir="auto" data-i18n="tag.har">Human Action Recognition</li>
               <li dir="auto" data-i18n="tag.cv2">Computer Vision</li>
               <li data-i18n="tag.mmt">Multimodal Transformers</li>
               <li dir="auto" data-i18n="tag.aerial2">Aerial Intelligence</li>
             </ul>
-            <p class="paper-summary" data-i18n="gamt.summary">This work combines skeletal geometry with visual features to recognize human actions in crowded aerial scenes. Geometry-guided attention aligns pose-derived information with localized image patches, and a Transformer fuses the modalities for the final prediction.</p>
+            <span class="paper-more" aria-hidden="true">
+              <span class="when-closed" data-i18n="paper.more2">Read more</span><span class="when-open" data-i18n="paper.less2">Close</span>
+              <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+            </span>
           </div>
-
-          <div class="results">
-            <div class="results-main">
-              <div class="results-head">
-                <span class="label" data-i18n="paper.mainResults2">Main experimental results</span>
-                <strong data-i18n="gamt.dataset">Synthetic aerial crowded-scene dataset, generated using Gemini</strong>
-              </div>
-              <dl class="metrics metrics-2">
-                <div><dt class="metric-key label" data-i18n="metric.meanAcc3">Mean Accuracy</dt><dd class="metric-val" dir="ltr" style="--v:0.8560">85.6%</dd></div>
-                <div><dt class="metric-key label" dir="ltr">Macro-F1</dt><dd class="metric-val" dir="ltr" style="--v:0.7700">77.0%</dd></div>
-              </dl>
-              <div class="split">
-                <span class="split-total" data-i18n="gamt.total"><strong>29,232</strong> pedestrian crops in total</span>
-                <div class="split-bar" aria-hidden="true">
-                  <i class="split-train" style="flex:16369"></i><i class="split-val" style="flex:7017"></i><i class="split-test" style="flex:5846"></i>
+          <div class="paper-details" id="gamt-details">
+            <div class="paper-inner">
+              <div class="paper-intro">
+                <div>
+                  <h4 class="label" data-i18n="paper.overview2">Overview</h4>
+                  <p class="paper-summary" data-i18n="gamt.summary">This work combines skeletal geometry with visual features to recognize human actions in crowded aerial scenes. Geometry-guided attention aligns pose-derived information with localized image patches, and a Transformer fuses the modalities for the final prediction.</p>
                 </div>
-                <ul class="split-key">
-                  <li style="flex:16369"><b dir="ltr">16,369</b><span data-i18n="gamt.train">Training</span></li>
-                  <li style="flex:7017"><b dir="ltr">7,017</b><span data-i18n="gamt.val">Validation</span></li>
-                  <li style="flex:5846"><b dir="ltr">5,846</b><span data-i18n="gamt.test">Testing</span></li>
-                </ul>
+                <dl class="paper-meta">
+                  <div>
+                    <dt class="label" data-i18n="paper.role2">My role</dt>
+                    <dd><span data-i18n="gamt.position">Co-author</span> · <span class="paper-code en-run" lang="en">GAMT</span></dd>
+                  </div>
+                  <div>
+                    <dt class="label" data-i18n="paper.authorsOrder">Authors, in manuscript order</dt>
+                    <dd class="en-run" lang="en">Abubaker Salih, Hussein Samma, <span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span></dd>
+                  </div>
+                  <div>
+                    <dt class="label" data-i18n="paper.affiliations">Affiliations</dt>
+                    <dd data-i18n="gamt.affil">SDAIA-KFUPM Joint Research Center for AI · Arab Open University</dd>
+                  </div>
+                </dl>
               </div>
-            </div>
-            <div class="results-side">
-              <div class="results-head">
-                <span class="label" data-i18n="paper.benchmark2">Additional benchmark</span>
-                <strong data-i18n="gamt.benchName">Stanford40: a separate evaluation</strong>
+              <div class="results">
+                <div class="results-main">
+                  <div class="results-head">
+                    <span class="label" data-i18n="paper.mainResults2">Main experimental results</span>
+                    <strong data-i18n="gamt.dataset">Synthetic aerial crowded-scene dataset, generated using Gemini</strong>
+                  </div>
+                  <dl class="metrics metrics-2">
+                    <div><dt class="metric-key label" data-i18n="metric.meanAcc3">Mean Accuracy</dt><dd class="metric-val" dir="ltr" style="--v:0.8560">85.6%</dd></div>
+                    <div><dt class="metric-key label" dir="ltr">Macro-F1</dt><dd class="metric-val" dir="ltr" style="--v:0.7700">77.0%</dd></div>
+                  </dl>
+                  <div class="split">
+                    <span class="split-total" data-i18n="gamt.total"><strong>29,232</strong> pedestrian crops in total</span>
+                    <div class="split-bar" aria-hidden="true">
+                      <i class="split-train" style="flex:16369"></i><i class="split-val" style="flex:7017"></i><i class="split-test" style="flex:5846"></i>
+                    </div>
+                    <ul class="split-key">
+                      <li style="flex:16369"><b dir="ltr">16,369</b><span data-i18n="gamt.train">Training</span></li>
+                      <li style="flex:7017"><b dir="ltr">7,017</b><span data-i18n="gamt.val">Validation</span></li>
+                      <li style="flex:5846"><b dir="ltr">5,846</b><span data-i18n="gamt.test">Testing</span></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="results-side">
+                  <div class="results-head">
+                    <span class="label" data-i18n="paper.benchmark2">Additional benchmark</span>
+                    <strong data-i18n="gamt.benchName">Stanford40: a separate evaluation</strong>
+                  </div>
+                  <dl class="bench-list">
+                    <div><dt class="metric-key label" dir="ltr">mAP</dt><dd class="bench-val" dir="ltr" style="--v:0.9840">98.40%</dd></div>
+                    <div><dt class="metric-key label" data-i18n="metric.acc">Accuracy</dt><dd class="bench-val" dir="ltr" style="--v:0.9581">95.81%</dd></div>
+                    <div><dt class="metric-key label" data-i18n="metric.precision">Precision</dt><dd class="bench-val" dir="ltr" style="--v:0.9542">95.42%</dd></div>
+                    <div><dt class="metric-key label" data-i18n="metric.recall">Recall</dt><dd class="bench-val" dir="ltr" style="--v:0.9552">95.52%</dd></div>
+                    <div><dt class="metric-key label" dir="ltr">F1</dt><dd class="bench-val" dir="ltr" style="--v:0.9543">95.43%</dd></div>
+                  </dl>
+                  <p class="metric-note" data-i18n="gamt.benchNote">Stanford40 results are not aerial crowded-scene results and should not be read alongside them.</p>
+                </div>
               </div>
-              <dl class="bench-list">
-                <div><dt class="metric-key label" dir="ltr">mAP</dt><dd class="bench-val" dir="ltr" style="--v:0.9840">98.40%</dd></div>
-                <div><dt class="metric-key label" data-i18n="metric.acc">Accuracy</dt><dd class="bench-val" dir="ltr" style="--v:0.9581">95.81%</dd></div>
-                <div><dt class="metric-key label" data-i18n="metric.precision">Precision</dt><dd class="bench-val" dir="ltr" style="--v:0.9542">95.42%</dd></div>
-                <div><dt class="metric-key label" data-i18n="metric.recall">Recall</dt><dd class="bench-val" dir="ltr" style="--v:0.9552">95.52%</dd></div>
-                <div><dt class="metric-key label" dir="ltr">F1</dt><dd class="bench-val" dir="ltr" style="--v:0.9543">95.43%</dd></div>
-              </dl>
-              <p class="metric-note" data-i18n="gamt.benchNote">Stanford40 results are not aerial crowded-scene results and should not be read alongside them.</p>
-            </div>
-          </div>
 
-          <div class="paper-body">
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.problem2">Research problem</h4>
-              <p data-i18n="gamt.problem">Human action recognition in crowded aerial scenes is challenging because of overlapping bodies, visual clutter, pedestrian scale variation, and occlusion. This research investigates how geometric and visual information can be combined to improve recognition in these scenes.</p>
-            </div>
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.contributions2">Key contributions</h4>
-              <ol class="num-list">
-                <li data-i18n="gamt.c1"><strong>Geometry-guided attention:</strong> cross-modal attention aligns geometric representations with localized visual patch features.</li>
-                <li data-i18n="gamt.c2"><strong>Skeletal geometry representation:</strong> pose keypoints are expressed as normalized distances from the pedestrian center.</li>
-                <li data-i18n="gamt.c3"><strong>Transformer-based fusion:</strong> modalities are combined using a learnable fusion token.</li>
-              </ol>
-            </div>
-            <div class="paper-block paper-block-flush">
-              <h4 class="label" data-i18n="paper.method2">Methodology</h4>
-              <ul class="method-list">
-                <li><b class="en-run" lang="en">DINOv2 ViT-L/14</b><span data-i18n="gamt.m1">Frozen visual backbone with a lightweight residual adapter</span></li>
-                <li><b class="en-run" lang="en">DETR</b><span data-i18n="gamt.m2">Pedestrian detections</span></li>
-                <li><b class="en-run" lang="en">ViTPose</b><span data-i18n="gamt.m3">Pose estimation</span></li>
-                <li><b dir="auto" data-i18n="gamt.m4k">Skeletal geometry</b><span data-i18n="gamt.m4">Normalized distances of pose keypoints from the pedestrian center</span></li>
-                <li><b dir="auto" data-i18n="gamt.m5k">Viewpoint embeddings</b><span data-i18n="gamt.m5">Learnable embeddings, evaluated without improving results (see limitations)</span></li>
-                <li><b dir="auto" data-i18n="gamt.m6k">Cross-modal attention</b><span data-i18n="gamt.m6">Geometry-guided alignment with localized visual patch features</span></li>
-                <li><b class="en-run" lang="en">Fusion Transformer</b><span data-i18n="gamt.m7">Multimodal fusion using a learnable fusion token</span></li>
-              </ul>
-            </div>
-            <div class="paper-block">
-              <h4 class="label" data-i18n="paper.ablation">Ablation study: removing geometry</h4>
-              <table class="ablation">
-                <caption class="sr-only" data-i18n="gamt.tableCaption">Effect of removing the geometry component on the synthetic crowded-scene dataset.</caption>
-                <tbody>
-                  <tr><th scope="rowgroup" colspan="3" data-i18n="metric.meanAcc4">Mean Accuracy</th></tr>
-                  <tr>
-                    <th scope="row" data-i18n="gamt.full1">Full model</th>
-                    <td class="bar-cell"><span class="bar-track"><span class="bar-fill" style="width:85.6%"></span></span></td>
-                    <td class="val" dir="ltr">85.6%</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" data-i18n="gamt.noGeo1">Without geometry</th>
-                    <td class="bar-cell"><span class="bar-track"><span class="bar-fill is-removed" style="width:82.9%"></span></span></td>
-                    <td class="val" dir="ltr">82.9%</td>
-                  </tr>
-                  </tbody>
-                <tbody>
-                  <tr><th scope="rowgroup" colspan="3" dir="ltr" class="en-run">Macro-F1</th></tr>
-                  <tr>
-                    <th scope="row" data-i18n="gamt.full2">Full model</th>
-                    <td class="bar-cell"><span class="bar-track"><span class="bar-fill" style="width:77%"></span></span></td>
-                    <td class="val" dir="ltr">77.0%</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" data-i18n="gamt.noGeo2">Without geometry</th>
-                    <td class="bar-cell"><span class="bar-track"><span class="bar-fill is-removed" style="width:72.3%"></span></span></td>
-                    <td class="val" dir="ltr">72.3%</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="paper-block paper-block-wide">
-              <h4 class="label" data-i18n="paper.limitsFuture">Limitations and future work</h4>
-              <ul class="plain-list">
-                <li data-i18n="gamt.l1">The viewpoint modality did not provide an improvement, partly because of distribution imbalance and its derivation from the same keypoints.</li>
-                <li data-i18n="gamt.l2">The main results come from a synthetic dataset, so evaluation on larger real-world crowded-scene datasets is needed.</li>
-                <li data-i18n="gamt.l3">Viewpoint imbalance requires further investigation.</li>
-              </ul>
+              <div class="paper-body">
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.problem2">Research problem</h4>
+                  <p data-i18n="gamt.problem">Human action recognition in crowded aerial scenes is challenging because of overlapping bodies, visual clutter, pedestrian scale variation, and occlusion. This research investigates how geometric and visual information can be combined to improve recognition in these scenes.</p>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.contributions2">Key contributions</h4>
+                  <ol class="num-list">
+                    <li data-i18n="gamt.c1"><strong>Geometry-guided attention:</strong> cross-modal attention aligns geometric representations with localized visual patch features.</li>
+                    <li data-i18n="gamt.c2"><strong>Skeletal geometry representation:</strong> pose keypoints are expressed as normalized distances from the pedestrian center.</li>
+                    <li data-i18n="gamt.c3"><strong>Transformer-based fusion:</strong> modalities are combined using a learnable fusion token.</li>
+                  </ol>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.method2">Methodology</h4>
+                  <ul class="method-list">
+                    <li><b class="en-run" lang="en">DINOv2 ViT-L/14</b><span data-i18n="gamt.m1">Frozen visual backbone with a lightweight residual adapter</span></li>
+                    <li><b class="en-run" lang="en">DETR</b><span data-i18n="gamt.m2">Pedestrian detections</span></li>
+                    <li><b class="en-run" lang="en">ViTPose</b><span data-i18n="gamt.m3">Pose estimation</span></li>
+                    <li><b dir="auto" data-i18n="gamt.m4k">Skeletal geometry</b><span data-i18n="gamt.m4">Normalized distances of pose keypoints from the pedestrian center</span></li>
+                    <li><b dir="auto" data-i18n="gamt.m5k">Viewpoint embeddings</b><span data-i18n="gamt.m5">Learnable embeddings, evaluated without improving results (see limitations)</span></li>
+                    <li><b dir="auto" data-i18n="gamt.m6k">Cross-modal attention</b><span data-i18n="gamt.m6">Geometry-guided alignment with localized visual patch features</span></li>
+                    <li><b class="en-run" lang="en">Fusion Transformer</b><span data-i18n="gamt.m7">Multimodal fusion using a learnable fusion token</span></li>
+                  </ul>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.ablation">Ablation study: removing geometry</h4>
+                  <table class="ablation">
+                    <caption class="sr-only" data-i18n="gamt.tableCaption">Effect of removing the geometry component on the synthetic crowded-scene dataset.</caption>
+                    <tbody>
+                      <tr><th scope="rowgroup" colspan="3" data-i18n="metric.meanAcc4">Mean Accuracy</th></tr>
+                      <tr>
+                        <th scope="row" data-i18n="gamt.full1">Full model</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill" style="width:85.6%"></span></span></td>
+                        <td class="val" dir="ltr">85.6%</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" data-i18n="gamt.noGeo1">Without geometry</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill is-removed" style="width:82.9%"></span></span></td>
+                        <td class="val" dir="ltr">82.9%</td>
+                      </tr>
+                      </tbody>
+                    <tbody>
+                      <tr><th scope="rowgroup" colspan="3" dir="ltr" class="en-run">Macro-F1</th></tr>
+                      <tr>
+                        <th scope="row" data-i18n="gamt.full2">Full model</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill" style="width:77%"></span></span></td>
+                        <td class="val" dir="ltr">77.0%</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" data-i18n="gamt.noGeo2">Without geometry</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill is-removed" style="width:72.3%"></span></span></td>
+                        <td class="val" dir="ltr">72.3%</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="paper-block paper-block-wide">
+                  <h4 class="label" data-i18n="paper.limitsFuture">Limitations and future work</h4>
+                  <ul class="plain-list">
+                    <li data-i18n="gamt.l1">The viewpoint modality did not provide an improvement, partly because of distribution imbalance and its derivation from the same keypoints.</li>
+                    <li data-i18n="gamt.l2">The main results come from a synthetic dataset, so evaluation on larger real-world crowded-scene datasets is needed.</li>
+                    <li data-i18n="gamt.l3">Viewpoint imbalance requires further investigation.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </article>
@@ -950,8 +980,9 @@
     </div>
   </footer>
 
-  <script src="assets/js/translations.js?v=20261217b"></script>
+  <script src="assets/js/translations.js?v=20261217c"></script>
   <script src="assets/js/main.js?v=20261216b"></script>
+  <script src="assets/js/research.js?v=20261217c"></script>
   <script type="module" src="assets/js/moments/moments-section.js?v=20261217b"></script>
 </body>
 </html>
