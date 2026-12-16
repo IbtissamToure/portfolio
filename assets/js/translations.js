@@ -73,8 +73,6 @@ window.PORTFOLIO_AR = {
   'paper.less2': 'إغلاق',
   'paper.overview': 'نظرة عامة',
   'paper.overview2': 'نظرة عامة',
-  'paper.role': 'دوري',
-  'paper.role2': 'دوري',
   'paper.authors': 'المؤلفون',
   'paper.authorsOrder': 'المؤلفون بترتيب المخطوطة',
   'paper.affiliation': 'الجهة البحثية',

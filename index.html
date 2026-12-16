@@ -52,7 +52,7 @@
   <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/bricolage-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/e-mark.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261217c">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217d">
   <link rel="stylesheet" href="assets/css/moments.css?v=20261217b">
 </head>
 <body>
@@ -203,26 +203,32 @@
           <p data-i18n="research.intro">Both studies address aerial computer vision under difficult visual conditions. Both manuscripts have been submitted to journals: VGMKG to Applied Soft Computing and GAMT to Applied Intelligence. Results are reported separately for each dataset.</p>
         </header>
 
-        <!-- To add research: copy one <article class="paper">, give it new ids, and change the text.
+        <!-- To add research: copy one <article class="paper spot">, give it new ids, and change the text.
              .paper-row is always visible; .paper-details opens on click or from the URL (#research-vgmkg).
              Paper, poster, code or demo links go in <p class="project-links"> at the end of .paper-inner, as
              <a class="text-link" target="_blank" rel="noopener">. Arabic goes in translations.js by data-i18n key. -->
         <!-- Research 1: VGMKG -->
-        <article class="paper" id="research-vgmkg" aria-labelledby="vgmkg-title" data-reveal>
+        <article class="paper spot" id="research-vgmkg" aria-labelledby="vgmkg-title" data-reveal>
           <div class="paper-row">
-            <h3 class="paper-title en-run" id="vgmkg-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="vgmkg-details">Visibility-Guided Multimodal Transformer with Knowledge Graph for Aerial Pedestrian Attribute Recognition</button></h3>
-            <p class="paper-status" data-i18n="vgmkg.status">Submitted to Applied Soft Computing</p>
-            <p class="paper-short" data-i18n="vgmkg.short">Uses the visibility of body parts as an explicit signal, with a heterogeneous knowledge graph, to recognize pedestrian attributes in aerial imagery.</p>
-            <ul class="tags paper-focus">
-              <li dir="auto" data-i18n="tag.cv">Computer Vision</li>
-              <li dir="auto" data-i18n="tag.multimodal">Multimodal Learning</li>
-              <li dir="auto" data-i18n="tag.kg">Knowledge Graphs</li>
-              <li dir="auto" data-i18n="tag.aerial">Aerial Intelligence</li>
-            </ul>
-            <span class="paper-more" aria-hidden="true">
-              <span class="when-closed" data-i18n="paper.more">Read more</span><span class="when-open" data-i18n="paper.less">Close</span>
-              <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
-            </span>
+            <div class="paper-bar">
+              <span class="paper-code en-run" lang="en">VGMKG</span>
+              <span class="status status-submitted" data-i18n="vgmkg.status">Submitted to Applied Soft Computing</span>
+              <span class="status status-plain" data-i18n="vgmkg.position">First Author</span>
+            </div>
+            <div class="paper-head">
+              <h3 class="paper-title en-run" id="vgmkg-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="vgmkg-details">Visibility-Guided Multimodal Transformer with Knowledge Graph for Aerial Pedestrian Attribute Recognition</button></h3>
+              <p class="paper-short" data-i18n="vgmkg.short">Uses the visibility of body parts as an explicit signal, with a heterogeneous knowledge graph, to recognize pedestrian attributes in aerial imagery.</p>
+              <ul class="tags paper-focus">
+                <li dir="auto" data-i18n="tag.cv">Computer Vision</li>
+                <li dir="auto" data-i18n="tag.multimodal">Multimodal Learning</li>
+                <li dir="auto" data-i18n="tag.kg">Knowledge Graphs</li>
+                <li dir="auto" data-i18n="tag.aerial">Aerial Intelligence</li>
+              </ul>
+              <span class="paper-more" aria-hidden="true">
+                <span class="when-closed" data-i18n="paper.more">Read more</span><span class="when-open" data-i18n="paper.less">Close</span>
+                <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+              </span>
+            </div>
           </div>
           <div class="paper-details" id="vgmkg-details">
             <div class="paper-inner">
@@ -232,10 +238,6 @@
                   <p class="paper-summary" data-i18n="vgmkg.summary">This work treats the visibility of body parts as an explicit signal when recognizing pedestrian attributes in aerial imagery. It combines visual, textual, and structural representations, and uses a heterogeneous knowledge graph to reason over relationships between body parts and attribute groups.</p>
                 </div>
                 <dl class="paper-meta">
-                  <div>
-                    <dt class="label" data-i18n="paper.role">My role</dt>
-                    <dd><span data-i18n="vgmkg.position">First Author</span> · <span class="paper-code en-run" lang="en">VGMKG</span></dd>
-                  </div>
                   <div>
                     <dt class="label" data-i18n="paper.authors">Authors</dt>
                     <dd class="en-run" lang="en"><span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span>, Hussein Samma, Abubaker Salih</dd>
@@ -310,21 +312,27 @@
         </article>
 
         <!-- Research 2: GAMT -->
-        <article class="paper" id="research-gamt" aria-labelledby="gamt-title" data-reveal>
+        <article class="paper spot" id="research-gamt" aria-labelledby="gamt-title" data-reveal>
           <div class="paper-row">
-            <h3 class="paper-title en-run" id="gamt-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="gamt-details">Geometry-Aware Multimodal Transformer for Human Action Recognition in Crowded Aerial Scenes</button></h3>
-            <p class="paper-status" data-i18n="gamt.status">Submitted to Applied Intelligence</p>
-            <p class="paper-short" data-i18n="gamt.short">Combines skeletal geometry with visual features, through geometry-guided attention, to recognize human actions in crowded aerial scenes.</p>
-            <ul class="tags paper-focus">
-              <li dir="auto" data-i18n="tag.har">Human Action Recognition</li>
-              <li dir="auto" data-i18n="tag.cv2">Computer Vision</li>
-              <li data-i18n="tag.mmt">Multimodal Transformers</li>
-              <li dir="auto" data-i18n="tag.aerial2">Aerial Intelligence</li>
-            </ul>
-            <span class="paper-more" aria-hidden="true">
-              <span class="when-closed" data-i18n="paper.more2">Read more</span><span class="when-open" data-i18n="paper.less2">Close</span>
-              <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
-            </span>
+            <div class="paper-bar">
+              <span class="paper-code en-run" lang="en">GAMT</span>
+              <span class="status status-submitted" data-i18n="gamt.status">Submitted to Applied Intelligence</span>
+              <span class="status status-plain" data-i18n="gamt.position">Co-author</span>
+            </div>
+            <div class="paper-head">
+              <h3 class="paper-title en-run" id="gamt-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="gamt-details">Geometry-Aware Multimodal Transformer for Human Action Recognition in Crowded Aerial Scenes</button></h3>
+              <p class="paper-short" data-i18n="gamt.short">Combines skeletal geometry with visual features, through geometry-guided attention, to recognize human actions in crowded aerial scenes.</p>
+              <ul class="tags paper-focus">
+                <li dir="auto" data-i18n="tag.har">Human Action Recognition</li>
+                <li dir="auto" data-i18n="tag.cv2">Computer Vision</li>
+                <li data-i18n="tag.mmt">Multimodal Transformers</li>
+                <li dir="auto" data-i18n="tag.aerial2">Aerial Intelligence</li>
+              </ul>
+              <span class="paper-more" aria-hidden="true">
+                <span class="when-closed" data-i18n="paper.more2">Read more</span><span class="when-open" data-i18n="paper.less2">Close</span>
+                <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+              </span>
+            </div>
           </div>
           <div class="paper-details" id="gamt-details">
             <div class="paper-inner">
@@ -334,10 +342,6 @@
                   <p class="paper-summary" data-i18n="gamt.summary">This work combines skeletal geometry with visual features to recognize human actions in crowded aerial scenes. Geometry-guided attention aligns pose-derived information with localized image patches, and a Transformer fuses the modalities for the final prediction.</p>
                 </div>
                 <dl class="paper-meta">
-                  <div>
-                    <dt class="label" data-i18n="paper.role2">My role</dt>
-                    <dd><span data-i18n="gamt.position">Co-author</span> · <span class="paper-code en-run" lang="en">GAMT</span></dd>
-                  </div>
                   <div>
                     <dt class="label" data-i18n="paper.authorsOrder">Authors, in manuscript order</dt>
                     <dd class="en-run" lang="en">Abubaker Salih, Hussein Samma, <span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span></dd>
@@ -399,7 +403,7 @@
                     <li data-i18n="gamt.c3"><strong>Transformer-based fusion:</strong> modalities are combined using a learnable fusion token.</li>
                   </ol>
                 </div>
-                <div class="paper-block">
+                <div class="paper-block paper-block-flush">
                   <h4 class="label" data-i18n="paper.method2">Methodology</h4>
                   <ul class="method-list">
                     <li><b class="en-run" lang="en">DINOv2 ViT-L/14</b><span data-i18n="gamt.m1">Frozen visual backbone with a lightweight residual adapter</span></li>
@@ -980,7 +984,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/translations.js?v=20261217c"></script>
+  <script src="assets/js/translations.js?v=20261217d"></script>
   <script src="assets/js/main.js?v=20261216b"></script>
   <script src="assets/js/research.js?v=20261217c"></script>
   <script type="module" src="assets/js/moments/moments-section.js?v=20261217b"></script>
