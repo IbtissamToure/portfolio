@@ -354,6 +354,8 @@ table { border-collapse: collapse; width: 100%; }
 .plain-list li { position: relative; padding-inline-start: 1rem; font-size: var(--size-small); line-height: 1.5; color: var(--navy-2); }
 .plain-list li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: .6em; width: .35rem; height: .35rem; border-radius: 50%; background: var(--cyan-deep); }
 
+.paper-links { margin: 0; padding: 1.25rem clamp(1.1rem, 3.5vw, 2.5rem) 1.75rem; border-block-start: 1px solid var(--line); }
+.paper-block .ablation + .metric-note { margin-block-start: .75rem; }
 .ablation th, .ablation td { padding: .4rem 0; text-align: start; font-size: .875rem; font-weight: 400; vertical-align: middle; border-block-start: 1px solid var(--line); line-height: 1.3; }
 .ablation tbody tr:first-child th, .ablation tbody tr:first-child td { border-block-start: 0; }
 .ablation th[scope="rowgroup"] { padding-block: .75rem .15rem; font-weight: 600; color: var(--navy); border-block-start: 0; }

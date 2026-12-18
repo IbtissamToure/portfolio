@@ -52,7 +52,7 @@
   <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/bricolage-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/e-mark.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261217d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261218a">
   <link rel="stylesheet" href="assets/css/moments.css?v=20261217b">
 </head>
 <body>
@@ -199,13 +199,13 @@
       <div class="wrap">
         <header class="sec-head" data-reveal>
           <span class="sec-num" dir="ltr">02</span>
-          <h2 id="research-h" data-i18n="research.title">Two manuscripts on seeing people from the air</h2>
-          <p data-i18n="research.intro">Both studies address aerial computer vision under difficult visual conditions. Both manuscripts have been submitted to journals: VGMKG to Applied Soft Computing and GAMT to Applied Intelligence. Results are reported separately for each dataset.</p>
+          <h2 id="research-h" data-i18n="research.title">Two manuscripts and one published paper</h2>
+          <p data-i18n="research.intro">Two studies address aerial computer vision under difficult visual conditions. Both manuscripts have been submitted to journals: VGMKG to Applied Soft Computing and GAMT to Applied Intelligence. The third, published from my FlyRank AI internship, ranks which web pages are likely to lose search visibility. Results are reported separately for each dataset.</p>
         </header>
 
         <!-- To add research: copy one <article class="paper spot">, give it new ids, and change the text.
              .paper-row is always visible; .paper-details opens on click or from the URL (#research-vgmkg).
-             Paper, poster, code or demo links go in <p class="project-links"> at the end of .paper-inner, as
+             Paper, poster, code or demo links go in <p class="project-links paper-links"> at the end of .paper-inner, as
              <a class="text-link" target="_blank" rel="noopener">. Arabic goes in translations.js by data-i18n key. -->
         <!-- Research 1: VGMKG -->
         <article class="paper spot" id="research-vgmkg" aria-labelledby="vgmkg-title" data-reveal>
@@ -456,6 +456,140 @@
                   </ul>
                 </div>
               </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Research 3: FlyRank AI -->
+        <article class="paper spot" id="research-flyrank" aria-labelledby="flyrank-title" data-reveal>
+          <div class="paper-row">
+            <div class="paper-bar">
+              <span class="paper-code en-run" lang="en">FlyRank AI</span>
+              <span class="status status-done" data-i18n="flyrank.status">Published · November 2026</span>
+              <span class="status status-plain" data-i18n="flyrank.position">Sole author</span>
+            </div>
+            <div class="paper-head">
+              <h3 class="paper-title en-run" id="flyrank-title" lang="en"><button type="button" class="paper-toggle" aria-expanded="false" aria-controls="flyrank-details">Which pages are about to lose search visibility? A leakage-safe decline-risk ranking</button></h3>
+              <p class="paper-short" data-i18n="flyrank.short">Ranks content pages by their risk of losing search visibility next month, so content teams know which pages to review first.</p>
+              <ul class="tags paper-focus">
+                <li dir="auto" data-i18n="tag.ml">Machine Learning</li>
+                <li dir="auto" data-i18n="tag.search">Search Analytics</li>
+                <li dir="auto" data-i18n="tag.leakage">Leakage-Safe Validation</li>
+                <li dir="auto" data-i18n="tag.decision">Decision Support</li>
+              </ul>
+              <span class="paper-more" aria-hidden="true">
+                <span class="when-closed" data-i18n="paper.more3">Read more</span><span class="when-open" data-i18n="paper.less3">Close</span>
+                <svg class="icon-line" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="paper-details" id="flyrank-details">
+            <div class="paper-inner">
+              <div class="paper-intro">
+                <h4 class="label" data-i18n="paper.overview3">Overview</h4>
+                <p class="paper-summary" data-i18n="flyrank.summary">Using 23,727 anonymized pages from 31 client sites, this study splits each page’s 90-day history into three 30-day windows: the model learns from days 31–90 and predicts days 1–30, so feature and label windows never overlap. The output is a reason-coded, per-client review playbook: decision support for prioritising human review, not a forecast of any single page.</p>
+                <dl class="paper-meta">
+                  <div>
+                    <dt class="label" data-i18n="paper.author3">Author</dt>
+                    <dd class="en-run" lang="en"><span class="author-me"><span class="logo-mark" aria-hidden="true">𝐄</span>Ibtissam Toure</span></dd>
+                  </div>
+                  <div>
+                    <dt class="label" data-i18n="paper.context3">Context</dt>
+                    <dd data-i18n="flyrank.affil">FlyRank AI · Machine learning internship capstone</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="results">
+                <div class="results-main">
+                  <div class="results-head">
+                    <span class="label" data-i18n="paper.mainResults3">Main experimental results</span>
+                    <strong data-i18n="flyrank.dataset">23,727 real, anonymized pages from 31 client sites · scored on client sites the model never saw</strong>
+                  </div>
+                  <dl class="metrics">
+                    <div><dt class="metric-key label" dir="ltr">ROC-AUC</dt><dd class="metric-val" dir="ltr" style="--v:0.60">0.60</dd></div>
+                    <div><dt class="metric-key label" data-i18n="flyrank.k2">Top-50 precision</dt><dd class="metric-val" dir="ltr" style="--v:0.84">84%</dd></div>
+                    <div><dt class="metric-key label" data-i18n="flyrank.k3">Base rate</dt><dd class="metric-val" dir="ltr" style="--v:0.63">63%</dd></div>
+                    <div><dt class="metric-key label" data-i18n="flyrank.k4">Clients where it beats the falling-traffic rule</dt><dd class="metric-val" dir="ltr">16 / 20</dd></div>
+                  </dl>
+                </div>
+                <div class="results-side">
+                  <div class="results-head">
+                    <span class="label" data-i18n="flyrank.baseLabel">Rule baselines</span>
+                    <strong data-i18n="flyrank.baseName">Same folds, same pages</strong>
+                  </div>
+                  <dl class="bench-list">
+                    <div><dt class="metric-key label" data-i18n="flyrank.b1">Already-falling rule, ROC-AUC</dt><dd class="bench-val" dir="ltr" style="--v:0.53">0.53</dd></div>
+                    <div><dt class="metric-key label" data-i18n="flyrank.b2">Highest-visibility rule, ROC-AUC</dt><dd class="bench-val" dir="ltr" style="--v:0.51">0.51</dd></div>
+                  </dl>
+                  <p class="metric-note" data-i18n="flyrank.benchNote">The common rules of thumb barely beat random ordering, which scores 0.50.</p>
+                </div>
+              </div>
+
+              <div class="paper-body">
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.problem3">Research problem</h4>
+                  <p data-i18n="flyrank.problem">Content teams can review only a handful of pages per client each month, and the common rules of thumb, such as highest traffic first or already dropping first, barely beat random ordering. This study asks whether a model that combines several simple signals can produce a better review order.</p>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.contributions3">Key contributions</h4>
+                  <ol class="num-list">
+                    <li data-i18n="flyrank.c1"><strong>Leakage-safe ranking:</strong> pages are ranked by their risk of losing 20% or more of their search impressions in the next month, using only information available before that month.</li>
+                    <li data-i18n="flyrank.c2"><strong>Leakage audit:</strong> found and fixed a flaw in my own earlier model, whose features overlapped the outcome month, and showed how far leaked features would inflate the score.</li>
+                    <li data-i18n="flyrank.c3"><strong>Data contract:</strong> written and verified on a 79M-row warehouse, with grain checks, source-availability rules, and a 9.8M-row monthly partition audit.</li>
+                    <li data-i18n="flyrank.c4"><strong>Action playbook:</strong> reason-coded actions (Protect, Improve, Investigate, Monitor) with human-review rules and monitoring triggers.</li>
+                  </ol>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.method3">Methodology</h4>
+                  <ul class="method-list">
+                    <li><b dir="auto" data-i18n="flyrank.m1k">Three windows</b><span data-i18n="flyrank.m1">Features from days 31–90, decline label from days 1–30</span></li>
+                    <li><b dir="auto" data-i18n="flyrank.m2k">19 features</b><span data-i18n="flyrank.m2">Traffic volume, momentum, click-through rate, content age, keyword context, and content type</span></li>
+                    <li><b class="en-run" lang="en">Logistic regression</b><span data-i18n="flyrank.m3">Primary model, chosen for interpretability</span></li>
+                    <li><b class="en-run" lang="en">Gradient boosting</b><span data-i18n="flyrank.m4">Non-linear check, slightly below logistic regression on every metric</span></li>
+                    <li><b dir="auto" data-i18n="flyrank.m5k">Rule baselines</b><span data-i18n="flyrank.m5">Highest visibility first, and already falling first</span></li>
+                    <li><b class="en-run" lang="en">GroupKFold (5)</b><span data-i18n="flyrank.m6">Cross-validation grouped by client, so every page is scored by a model that never saw its site</span></li>
+                  </ul>
+                </div>
+                <div class="paper-block">
+                  <h4 class="label" data-i18n="paper.leak3">Leakage check: the score you would have reported</h4>
+                  <table class="ablation">
+                    <caption class="sr-only" data-i18n="flyrank.tableCaption">ROC-AUC of the leakage-safe model compared with versions that put forbidden columns back in.</caption>
+                    <tbody>
+                      <tr><th scope="rowgroup" colspan="3" dir="ltr" class="en-run">ROC-AUC</th></tr>
+                      <tr>
+                        <th scope="row" data-i18n="flyrank.t1">Leakage-safe model</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill" style="width:60%"></span></span></td>
+                        <td class="val" dir="ltr">0.60</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" data-i18n="flyrank.t2">With 90-day aggregates</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill is-removed" style="width:69%"></span></span></td>
+                        <td class="val" dir="ltr">0.69</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" data-i18n="flyrank.t3">With the label field</th>
+                        <td class="bar-cell"><span class="bar-track"><span class="bar-fill is-removed" style="width:100%"></span></span></td>
+                        <td class="val" dir="ltr">1.00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p class="metric-note" data-i18n="flyrank.leakNote">The higher scores include the outcome month and would not survive deployment.</p>
+                </div>
+                <div class="paper-block paper-block-wide">
+                  <h4 class="label" data-i18n="paper.limits3">Limitations</h4>
+                  <ul class="plain-list">
+                    <li data-i18n="flyrank.l1">The label covers one forward month, so effects shared by all sites that month, such as seasonality or a search update, cannot be separated out.</li>
+                    <li data-i18n="flyrank.l2">A ROC-AUC of 0.60 is clearly better than chance and both rules, but its value is in reordering a review queue, not in judging single pages.</li>
+                    <li data-i18n="flyrank.l3">The ranking reports observed patterns, not causes, and says nothing about how Google’s ranking system works.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="project-links paper-links">
+                <a class="text-link" href="https://ibtissamtoure.github.io/FlyRank-Internship/" target="_blank" rel="noopener"><span data-i18n="paper.linkPaper3">Paper</span><svg class="icon-line flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <a class="text-link" href="https://github.com/IbtissamToure/FlyRank-Internship" target="_blank" rel="noopener"><span data-i18n="paper.linkCode3">Code</span><svg class="icon-line flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              </p>
             </div>
           </div>
         </article>
@@ -984,7 +1118,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/translations.js?v=20261217d"></script>
+  <script src="assets/js/translations.js?v=20261218a"></script>
   <script src="assets/js/main.js?v=20261216b"></script>
   <script src="assets/js/research.js?v=20261217c"></script>
   <script type="module" src="assets/js/moments/moments-section.js?v=20261217b"></script>
